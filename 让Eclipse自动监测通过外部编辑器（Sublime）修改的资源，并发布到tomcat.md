@@ -1,1 +1,1 @@
-1."Preferences-General-Workspace" 修改自动刷新发布
+* "Preferences-General-Workspace" 修改自动刷新发布, 这样就可以让Eclipse发布最新修改的代码，防止缓存。
